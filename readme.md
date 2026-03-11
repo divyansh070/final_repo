@@ -20,7 +20,7 @@ To make it easy for judges to navigate our architecture, we have modularized the
 ## 📥 Download Pre-Built Apps (Recommended for Judges)
 
 > **⚠️ Note on Desktop Authentication:** macOS and Windows do not natively support the Google Sign-In flow used in our Flutter application when running directly from the source code. 
-**🔗 [Click Here to Access the Google Drive Folder with the Apps](https://drive.google.com/drive/folders/1ANl6yK1zenKNtkXdeQC54bUvtkPAtZ5n?usp=sharing)**
+
 To ensure a smooth and hassle-free evaluation, we have compiled fully working executable files for your convenience. You can test the platform directly on your device without needing to set up the local environment. 
 
 All of these pre-built files are fully functional and ready to use. Please note that because these are independently distributed hackathon builds, your OS might flag them. Here is how to run them:
@@ -28,6 +28,8 @@ All of these pre-built files are fully functional and ready to use. Please note 
 * **Android (`.apk`)**: Download and install directly. You may need to allow "Install from unknown sources" in your device settings.
 * **Windows (`.exe`)**: When you launch the app, Windows Defender SmartScreen might block it. Simply click **"More info"** and then **"Run anyway"**.
 * **macOS (`.dmg`)**: If macOS blocks the app from opening, go to **System Settings > Privacy & Security**, scroll down to the Security section, and click **"Open Anyway"** next to the Study Buddy app prompt.
+
+**🔗 [Click Here to Access the Google Drive Folder with the Apps](https://drive.google.com/drive/folders/1ANl6yK1zenKNtkXdeQC54bUvtkPAtZ5n?usp=sharing)**
 
 ---
 
