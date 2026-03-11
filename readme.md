@@ -80,19 +80,20 @@ pip install -r requirements.txt
 python app.py 
 # Runs on [http://0.0.0.0:5001](http://0.0.0.0:5001)
 
-
+```
+---
 ### 1. Start the backend api
-
+```bash
 git clone [https://github.com/Arindam229/studybuddybackend.git](https://github.com/Arindam229/studybuddybackend.git)
 cd studybuddybackend
 npm install
 npm start
-
+```
 ### start the frontend 
-
+```bash
 git clone [https://github.com/Arindam229/studybuddyfrontend.git](https://github.com/Arindam229/studybuddyfrontend.git)
 cd studybuddyfrontend
 flutter pub get
 flutter run
-
+```
 
