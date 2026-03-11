@@ -82,14 +82,14 @@ python app.py
 
 ```
 ---
-### 1. Start the backend api
+### 2.  Start the backend api
 ```bash
 git clone [https://github.com/Arindam229/studybuddybackend.git](https://github.com/Arindam229/studybuddybackend.git)
 cd studybuddybackend
 npm install
 npm start
 ```
-### start the frontend 
+###  3. Start the frontend 
 ```bash
 git clone [https://github.com/Arindam229/studybuddyfrontend.git](https://github.com/Arindam229/studybuddyfrontend.git)
 cd studybuddyfrontend
